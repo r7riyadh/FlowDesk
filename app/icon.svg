@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#0C1927"/>
+  <!-- Headband -->
+  <path d="M16 8C11.58 8 8 11.58 8 16v4h2v-4c0-3.31 2.69-6 6-6s6 2.69 6 6v4h2v-4c0-4.42-3.58-8-8-8z" fill="#3B82F6"/>
+  <!-- Left Ear Cup -->
+  <rect x="6" y="15" width="4" height="6" rx="2" fill="#3B82F6"/>
+  <!-- Right Ear Cup -->
+  <rect x="22" y="15" width="4" height="6" rx="2" fill="#3B82F6"/>
+</svg>
